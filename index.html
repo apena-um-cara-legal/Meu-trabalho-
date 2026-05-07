@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Assuntos</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            padding: 40px;
+            background-color: #f5f5f5;
+        }
+
+        nav { margin-bottom: 20px; }
+        nav a { text-decoration: none; color: #333; font-weight: bold; }
+
+        /* Container que alinha as duas colunas lado a lado */
+        .wrapper {
+            display: flex;
+            justify-content: center;
+            gap: 40px; /* Espaço entre as duas colunas */
+            margin-top: 30px;
+        }
+
+        /* Cada coluna empilha 3 cards */
+        .coluna {
+            display: flex;
+            flex-direction: column;
+            gap: 20px; /* Espaço entre os cards da mesma coluna */
+        }
+
+        /* Estilo dos cards (links) */
+        .card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 380px;
+            height: 180px;
+            padding: 25px;
+            
+            background-color: #ffc2c2;
+            color: #ff434b;
+            border: 2px solid #000;
+            border-radius: 15px;
+            
+            text-align: center;
+            text-decoration: none; /* Remove o sublinhado */
+            font-size: 1.4rem;
+            font-weight: bold;
+            box-shadow: 4px 4px 0px #000; /* Estilo mais moderno */
+            transition: all 0.2s ease;
+        }
+
+        /* Efeito de clique e hover */
+        .card:hover {
+            background-color: #ffadad;
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px #000;
+        }
+
+        .card:active {
+            transform: translate(2px, 2px);
+            box-shadow: 1px 1px 0px #000;
+        }
+
+        hr { border: 0; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">← Página Inicial</a>
+    </nav>
+
+    <hr>
+
+    <div class="wrapper">
+        <!-- Coluna 1 -->
+        <div class="coluna">
+            <a class="card" href="tempo-livre.html">Como aproveitar o tempo livre</a>
+            <a class="card" href="organizar-vida.html">Como organizar sua vida</a>
+            <a class="card" href="adolescencia.html">Você aproveita sua adolescência?</a>
+        </div>
+
+        <!-- Coluna 2 -->
+        <div class="coluna">
+            <a class="card" href="dicas-estudo.html">Dicas de Estudo Eficientes</a>
+            <a class="card" href="hobbies.html">Descobrindo Novos Hobbies</a>
+            <a class="card" href="produtividade.html">Guia de Produtividade</a>
+        </div>
+    </div>
+    
+</body>
+</html>
